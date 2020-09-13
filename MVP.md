@@ -24,15 +24,15 @@ User can see answers to all questions
 
 User can edit their answer
 
-**5. Search Questions(09/26/2020, 2 days)**
+**5. Search Questions(09/28/2020, 2 days)**
 
 User can search for Questions based on Title
 
-**6.Topics(09/28/2020, 2 days)**
+**6.Topics(09/30/2020, 2 days)**
 
 Questions can be belong to a topic
 
 Clicking on a topic will bring up all Questions under that topic
 
 
-**7. Production README (09/29/2020, 1 day)**
+**7. Production README (10/1/2020, 1 day)**
