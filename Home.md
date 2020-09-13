@@ -1,4 +1,7 @@
 Welcome to the korra wiki!
+
+USER
+
 | column name     	| date type  	| constraints             	|
 |-----------------	|------------	|-------------------------	|
 | Id              	| integer    	| not null, primary key   	|
