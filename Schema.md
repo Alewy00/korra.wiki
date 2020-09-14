@@ -1,6 +1,6 @@
 
 
-USER
+**USER**
 
 | column name     	| date type  	| constraints             	|
 |-----------------	|------------	|-------------------------	|
@@ -12,7 +12,10 @@ USER
 | created_at      	| datetime   	| not null                	|
 | updated_at      	| datetime   	| not null                	|
 
-Question
+* References **Question** through a _has_many_ relationship
+* References **Answer** through a _has_many_ relationship
+
+**Question**
 
 | column name 	| data type 	| constraints                 	|
 |-------------	|-----------	|-----------------------------	|
@@ -23,7 +26,11 @@ Question
 | updated_at  	| datetime  	| not null                    	|
 | created_at  	| datetime  	| not null                    	|
 
-Answer 
+* References **User** through a _belongs_to_ relationship
+* Optional reference to **Topic** through a _belongs_to_ relationship
+
+
+**Answer **
 
 | column name 	| data type 	| constraints                   	|
 |-------------	|-----------	|-------------------------------	|
@@ -34,7 +41,10 @@ Answer
 | updated_at  	| datetime  	| not null                      	|
 | created_at  	| datetime  	| not null                      	|
 
-Topics
+* References **User** through a _belongs_to_ relationship
+* References **Question** through a _belongs_to_ relationship
+
+**Topic**
 
 | column name 	| data type 	| constraints           	|
 |-------------	|-----------	|-----------------------	|
@@ -42,5 +52,8 @@ Topics
 | title       	| string    	| not null              	|
 | updated_at  	| datetime  	| not null              	|
 | created_at  	| datetime  	| not null              	|
+
+* References **Question** through a _has_many_ relationship
+
 
 
