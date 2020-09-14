@@ -2,35 +2,36 @@
 
 **2. New account creation, login, and guest/demo login (09/22/2020, 2 days)**
 
-Users can sign up, sign in, log out
+* Users can sign up, sign in, log out
 
-Users can use a demo login to try the site
+* Users can use a demo login to try the site
 
-Users can't use certain features without logging in (Answer questions & Ask questions)
+* Users can't use certain features without logging in (Answer questions & Ask questions)
 
 **3. Questions(09/24/2020, 2 days)**
 
-Logged in User can write Questions
+* Logged in User can write Questions
 
-User can see Questions from all Users
+* User can see Questions from all Users
 
-User can edit their Question
+* User can edit their Question
 
 **4. Answers(09/26/2020, 2 days)**
 
-Logged in User can write answers to other questions
+* Logged in User can write answers to other questions
 
-User can see answers to all questions
+* User can see answers to all questions
 
-User can edit their answer
+* User can edit their answer
 
-**5. Search Questions(09/28/2020, 2 days)**
+**5.Topics(09/28/2020, 2 days)**
 
-User can search for Questions based on Title
+* Questions can be belong to a topic
 
-**6.Topics(09/30/2020, 2 days)**
+**6. Search Questions(09/30/2020, 2 days)**
 
-Questions can be belong to a topic
+* User can search for Questions based on Title
+* User can search for Questions based on Topic
 
 Clicking on a topic will bring up all Questions under that topic
 
