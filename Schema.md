@@ -11,3 +11,16 @@ USER
 | session_token   	| string     	| not null, index, unique 	|
 | created_at      	| datetime   	| not null                	|
 | updated_at      	| datetime   	| not null                	|
+
+Question
+
+| column name 	| data type 	| constraints                 	|
+|-------------	|-----------	|-----------------------------	|
+| Id          	| integer   	| not null, primary key       	|
+| body        	| string    	| not null                    	|
+| author_id   	| integer   	| not null, index,foreign key 	|
+| topic_id    	| integer   	| index,foreign key           	|
+| updated_at  	| datetime  	| not null                    	|
+| created_at  	| datetime  	| not null                    	|
+
+
