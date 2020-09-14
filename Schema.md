@@ -8,8 +8,8 @@
 | **email**         	| string     	| not null, index, unique 	|
 | **username**        	| string     	| not null, index, unique 	|
 | **password_digest** 	| string     	| not null                	|
-| **session_token **  	| string     	| not null, index, unique 	|
-| **created_at **     	| datetime   	| not null                	|
+| **session_token**  	| string     	| not null, index, unique 	|
+| **created_at**     	| datetime   	| not null                	|
 | **updated_at**      	| datetime   	| not null                	|
 
 * References **Question** through a _has_many_ relationship
@@ -36,8 +36,8 @@
 |-------------	|-----------	|-------------------------------	|
 | **id**          	| integer   	| not null, primary key         	|
 | **body**        	| string    	| not null                      	|
-| **author_id **  	| integer   	| not null, index,foreign key   	|
-| **question_id **	| integer   	| not, null, index, foreign key 	|
+| **author_id**  	| integer   	| not null, index,foreign key   	|
+| **question_id**	| integer   	| not, null, index, foreign key 	|
 | **updated_at**  	| datetime  	| not null                      	|
 | **created_at**  	| datetime  	| not null                      	|
 
@@ -48,8 +48,8 @@
 
 | column name 	| data type 	| constraints           	|
 |-------------	|-----------	|-----------------------	|
-|** id **         	| integer   	| not null, primary key 	|
-| **title **      	| string    	| not null              	|
+|**id**         	| integer   	| not null, primary key 	|
+| **title**      	| string    	| not null              	|
 | **updated_at**  	| datetime  	| not null              	|
 | **created_at**  	| datetime  	| not null              	|
 
