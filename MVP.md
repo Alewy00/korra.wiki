@@ -24,7 +24,7 @@
 
 * User can edit their answer
 
-**5.Topics(09/28/2020, 2 days)**
+**5. Topics(09/28/2020, 2 days)**
 
 * Questions can be belong to a topic
 
