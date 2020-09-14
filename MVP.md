@@ -32,8 +32,7 @@
 
 * User can search for Questions based on Title
 * User can search for Questions based on Topic
-
-Clicking on a topic will bring up all Questions under that topic
+* Clicking on a topic will bring up all Questions under that topic
 
 
 **7. Production README (10/1/2020, 1 day)**
