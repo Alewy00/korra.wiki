@@ -27,6 +27,7 @@
 | **created_at** 	| datetime  	| not null                    	|
 
 * References **User** through a _belongs_to_ relationship
+* References **Answer** through a _has_many_ relationship
 * Optional reference to **Topic** through a _belongs_to_ relationship
 
 
