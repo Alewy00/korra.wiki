@@ -31,7 +31,9 @@
 **6. Search Questions(09/30/2020, 2 days)**
 
 * User can search for Questions based on Title
+
 * User can search for Questions based on Topic
+
 * Clicking on a topic will bring up all Questions under that topic
 
 
