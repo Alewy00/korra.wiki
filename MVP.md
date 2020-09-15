@@ -12,7 +12,7 @@
 
 * Logged in User can write Questions
 
-* User (even if logged out) can see Questions from all Users
+* User (even if logged out) can see all questions
 
 * Logged in User can update their own question
 
