@@ -4,8 +4,8 @@
     Questions: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
+        body: "what is the best color?",
+        authorId: 1,
         likerIds: [11,25],
       },
 
