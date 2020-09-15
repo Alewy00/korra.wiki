@@ -12,17 +12,21 @@
 
 * Logged in User can write Questions
 
-* User can see Questions from all Users
+* User (even if logged out) can see Questions from all Users
 
-* User can edit their Question
+* Logged in User can update their own question
+
+* Logged in User can delete their question
 
 **4. Answers(09/26/2020, 2 days)**
 
 * Logged in User can write answers to other questions
 
-* User can see answers to all questions
+* User (even if logged out) can see all Answers 
 
 * User can edit their answer
+
+* User can delete their answer
 
 **5. Topics(09/28/2020, 2 days)**
 
