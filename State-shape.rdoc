@@ -29,11 +29,16 @@
     Users: {
       1: {
         id: 1,
-        username: "darth_vader",      
+        email: "IhateSand@gmail.com"
+        first name: "Darth"
+        last name: "Vader"
+             
       },
       2: {
         id: 2,
-        username: "the_joker",
+        email: "NANANA@gmail.com"
+        first name: "The"
+        last name: "Batman"
       }
     },
   },
