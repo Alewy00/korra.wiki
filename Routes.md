@@ -16,7 +16,7 @@ DELETE /api/session - Log out
 
 **Questions**
 
-GET /api/questions - returns relevant chirps (filtered by data/params)
+GET /api/questions - returns all questions
 
 POST /api/questions - creates a question
 
@@ -26,7 +26,7 @@ DELETE /api/questions/:id - delete a question
 
 **Answers**
 
-GET /api/answers - returns relevant chirps (filtered by data/params)
+GET /api/answers - returns all answers  
 
 POST /api/answers - creates a answer
 
