@@ -51,7 +51,6 @@
 | **updated_at**  	| datetime  	| not null              	|
 | **created_at**  	| datetime  	| not null              	|
 
-* References **Question** through a _has_many_ relationship
 
 **Question_topics**
 
