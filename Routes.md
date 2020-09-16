@@ -28,11 +28,13 @@ DELETE /api/questions/:id - delete a question
 
 GET /api/question/:id/answers - returns all answers to a specific question
 
-POST /api/question/:id/answer - creates a answer
+POST /api/question/:id/answer - creates a answer to a specific question
 
 PATCH /api/answers/:id - edit a answer
 
 DELETE /api/answers/:id - delete a answer
+
+
 
 
 
