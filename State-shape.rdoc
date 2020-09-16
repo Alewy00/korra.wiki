@@ -8,7 +8,7 @@
 
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
+        body: "what is the best food?",
         authorId: 2,
     },
 
@@ -16,12 +16,15 @@
       1: {
         id: 1,
         body: "blue is the best color",
-        author_id: 1,      
+        author_id: 1, 
+        question_id: 1,
+    
       },
       2: {
         id: 2,
         body: "burgers are the best food",
         author_id: 2,
+       question_id: 2,
       }
     Users: {
       1: {
@@ -35,13 +38,10 @@
     },
   },
 
-  ui: {
-    loading: true/false
-  },
-
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    QuestionForm: ["Question body cannot be blank"],
+    AnswerForm: ["Answer body cannot be blank"],
   },
 
-  session: { currentUserId: 25 }
+  session: { currentUserId: 1 }
