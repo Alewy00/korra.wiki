@@ -6,21 +6,22 @@ GET / StaticPagesController#root
 
 **User**
 
-POST /api/users
+POST /api/users - Sign up!
 
 **Session**
 
-POST /api/session
+POST /api/session - Log in
 
-DELETE /api/session
+DELETE /api/session - Log out
 
 **Questions**
 
-GET /api/chirps - returns relevant chirps (filtered by data/params)
-GET /api/chirps/:id - returns chirp
-POST /api/chirps - creates a chirp
-PATCH /api/chirps/:id - edit a chirp
-DELETE /api/chirps/:id - remove a chirp
+GET /api/questions - returns relevant chirps (filtered by data/params)
+POST /api/questions - creates a question
+PATCH /api/questions/:id - edit a question
+DELETE /api/questions/:id - delete a question
+
+
 
 
 
