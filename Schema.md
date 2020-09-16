@@ -59,10 +59,10 @@
 
 | column name 	| data type 	| constraints                  	|
 |-------------	|-----------	|------------------------------	|
-| question_id 	| integer   	| not null,index,foreign key   	|
-| topic_id    	| integer   	| not null, index, foreign key 	|
-| updated_at  	| datetime  	| not null                     	|
-| created_at  	| datetime  	| not null                     	|
+| **question_id** 	| integer   	| not null,index,foreign key   	|
+| **topic_id **   	| integer   	| not null, index, foreign key 	|
+| **updated_at  **	| datetime  	| not null                     	|
+| **created_at ** 	| datetime  	| not null                     	|
 
 
 
