@@ -1,35 +1,36 @@
 
-
-
     Questions: {
       1: {
         id: 1,
         body: "what is the best color?",
         authorId: 1,
-        likerIds: [11,25],
       },
 
       2: {
         id: 2,
         body: "bluebirds also like blue potatoes",
-        authorId: 25,
-        likerIds: [],
+        authorId: 2,
     },
 
-    users: {
-      11: {
-        id: 11,
-        username: "blue_macaw",
-        authoredChirpIds: [1, 3],
-        likedChirpIds: [1],     
+    Answers: {
+      1: {
+        id: 1,
+        body: "blue is the best color",
+        author_id: 1,      
       },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        authoredChirpIds: [2],
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
-        likedChirpIds: [1,3], 
-
+      2: {
+        id: 2,
+        body: "burgers are the best food",
+        author_id: 2,
+      }
+    Users: {
+      1: {
+        id: 1,
+        username: "darth_vader",      
+      },
+      2: {
+        id: 2,
+        username: "the_joker",
       }
     },
   },
