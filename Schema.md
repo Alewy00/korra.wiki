@@ -64,5 +64,7 @@
 | **updated_at**	| datetime  	| not null                     	|
 | **created_at** 	| datetime  	| not null                     	|
 
+* Join Table between **Question** and **Topic**
+
 
 
