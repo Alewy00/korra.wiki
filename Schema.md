@@ -21,6 +21,7 @@
 |-------------	|-----------	|-----------------------------	|
 |**id**         	| integer   	| not null, primary key       	|
 | **body**        	| string    	| not null                    	|
+| **author_id**  	| integer   	| not null, index,foreign key   	|
 | **updated_at** 	| datetime  	| not null                    	|
 | **created_at** 	| datetime  	| not null                    	|
 
