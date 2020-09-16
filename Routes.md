@@ -26,9 +26,9 @@ DELETE /api/questions/:id - delete a question
 
 **Answers**
 
-GET /api/question/:id/answer - returns answer to a specific questions
+GET /api/question/:id/answers - returns all answers to a specific question
 
-POST /api/answers - creates a answer
+POST /api/question/:id/answer - creates a answer
 
 PATCH /api/answers/:id - edit a answer
 
