@@ -6,7 +6,8 @@
 |-----------------	|------------	|-------------------------	|
 |**id**         	| integer    	| not null, primary key   	|
 | **email**         	| string     	| not null, index, unique 	|
-| **username**        	| string     	| not null, index, unique 	|
+| **first_name**        	| string     	| not null, index, unique 	|
+| **last_name**        	| string     	| not null, index, unique 	|
 | **password_digest** 	| string     	| not null                	|
 | **session_token**  	| string     	| not null, index, unique 	|
 | **created_at**     	| datetime   	| not null                	|
