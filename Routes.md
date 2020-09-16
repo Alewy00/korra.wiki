@@ -7,3 +7,14 @@ GET / StaticPagesController#root
 **User**
 
 POST /api/users
+
+**Session**
+
+POST /api/session
+
+DELETE /api/session
+
+**Questions**
+
+
+
