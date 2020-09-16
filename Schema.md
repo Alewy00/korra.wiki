@@ -22,7 +22,6 @@
 |**id**         	| integer   	| not null, primary key       	|
 | **body**        	| string    	| not null                    	|
 | **author_id**  	| integer   	| not null, index,foreign key 	|
-| **topic_id**    	| integer   	| index,foreign key           	|
 | **updated_at** 	| datetime  	| not null                    	|
 | **created_at** 	| datetime  	| not null                    	|
 
@@ -55,6 +54,15 @@
 | **created_at**  	| datetime  	| not null              	|
 
 * References **Question** through a _has_many_ relationship
+
+**Question_topics**
+
+| column name 	| data type 	| constraints                  	|
+|-------------	|-----------	|------------------------------	|
+| question_id 	| integer   	| not null,index,foreign key   	|
+| topic_id    	| integer   	| not null, index, foreign key 	|
+| updated_at  	| datetime  	| not null                     	|
+| created_at  	| datetime  	| not null                     	|
 
 
 
