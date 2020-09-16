@@ -24,7 +24,7 @@ PATCH /api/questions/:id - edit a question
 
 DELETE /api/questions/:id - delete a question
 
-**Questions**
+**Answers**
 
 GET /api/answers - returns relevant chirps (filtered by data/params)
 
