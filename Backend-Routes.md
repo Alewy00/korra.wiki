@@ -18,6 +18,8 @@ DELETE /api/session - Log out
 
 GET /api/questions - returns all questions
 
+GET /api/questions/:id - returns a specific questions
+
 POST /api/questions - creates a question
 
 PATCH /api/questions/:id - edit a question
