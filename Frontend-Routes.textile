@@ -18,46 +18,46 @@ The following routes, defined in App, will render components between NavBar and 
 
 **/login**
 
-* SessionForm
+   * SessionForm
 
 **/logout**
 
-* SessionForm
+   * SessionForm
 
 **/signup**
 
-* UserForm
+   * UserForm
 
 **/questions**
 
-* QuestionIndex
+   * QuestionIndex
 
 **/users/:userId**
 
-* ProfileComponent
+   * ProfileComponent
 
-* QuestionIndex
+   * QuestionIndex
 
 **/questions/new**
 
-* QuestionForm
+   * QuestionForm
 
 **/answers/new**
 
-* AnswerForm
+   * AnswerForm
 
 **/question/:questionId**
 
-* QuestionShow
+   * QuestionShow
 
 **/answer/:answerId**
 
-* AnswerShow
+   * AnswerShow
 
 **/question/:questionId/edit**
 
-* QuestionForm
+   * QuestionForm
 
 **/answer/:answerId/edit**
 
-* AnswerForm
+   * AnswerForm
