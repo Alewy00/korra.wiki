@@ -19,10 +19,6 @@ The following routes, defined in **App**, will render components between _NavBar
 
    * SessionForm
 
-**/logout**
-
-   * SessionForm
-
 **/signup**
 
    * UserForm
@@ -37,14 +33,6 @@ The following routes, defined in **App**, will render components between _NavBar
 
    * QuestionIndex
 
-**/questions/new**
-
-   * QuestionForm
-
-**/answers/new**
-
-   * AnswerForm
-
 **/question/:questionId**
 
    * QuestionShow
@@ -56,7 +44,3 @@ The following routes, defined in **App**, will render components between _NavBar
 **/question/:questionId/edit**
 
    * QuestionForm
-
-**/answer/:answerId/edit**
-
-   * AnswerForm
