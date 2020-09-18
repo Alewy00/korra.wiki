@@ -5,14 +5,14 @@ Our components are organized as follows:
 
 **Root**
 
-**App**
+   **App**
 
 
-_NavBar_
+      _NavBar_
 
-(main component goes here)
+       (   main component goes here)
 
-_Footer_
+      _Footer_
 
 The following routes, defined in App, will render components between NavBar and Footer.
 
