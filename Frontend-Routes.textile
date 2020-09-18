@@ -57,3 +57,7 @@ AnswerShow
 **/question/:questionId/edit**
 
 QuestionForm
+
+**/answer/:answerId/edit**
+
+AnswerForm
