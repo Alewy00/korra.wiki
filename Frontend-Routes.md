@@ -26,27 +26,24 @@ SessionForm
 
 UserForm
 
-**/feed**
+**/questions**
 
 QuestionIndex
 
-ChirpIndexItem
-
-/users/:userId
+**/users/:userId**
 
 ProfileComponent
 
-ChirpIndex
+QuestionIndex
 
-ChirpIndexItem
+**/questions/new**
 
-/chirps/new
+QuestionForm
 
-ChirpForm
-/chirps/:chirpId
+**/question/:questionId**
 
-ChirpShow
+QuestionShow
 
-/chirps/:chirpId/edit
+**/question/:questionId/edit**
 
-ChirpForm
+QuestionForm
